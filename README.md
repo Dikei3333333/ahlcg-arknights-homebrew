@@ -44,6 +44,6 @@
 
 ## 致谢与版权
 
-感谢大肥鱼协助编写 Haskell，也感谢参与设计讨论和测试的桌游与方舟玩家。感谢 [ArkhamHorror 模拟器](https://github.com/halogenandtoast/ArkhamHorror)、[中文本地版](https://github.com/Victorzhou1996/Arkham-Horror-Local-CN)及其维护者。
+感谢龙娘协助本版 ZIP 模组移植、规则测试和文档整理。感谢大肥鱼协助早期 Haskell 实现，也感谢参与设计讨论和测试的桌游与方舟玩家。感谢 [ArkhamHorror 模拟器](https://github.com/halogenandtoast/ArkhamHorror)、[中文本地版](https://github.com/Victorzhou1996/Arkham-Horror-Local-CN)及其维护者。
 
 本项目为非营利玩家同人创作。《诡镇奇谈：卡牌版》相关权利归 Fantasy Flight Games 所有，《明日方舟》角色与相关美术权利归鹰角网络所有。请勿用于商业用途。如有权利相关问题，请联系仓库维护者。
