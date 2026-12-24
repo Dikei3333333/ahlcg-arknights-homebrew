@@ -8,7 +8,7 @@
     ],
     "author": "Dikei",
     "status": "final",
-    "date_updated": "2026-12-24T09:57:03.397067Z",
+    "date_updated": "2026-12-24T10:19:19.184744Z",
     "external_link": "https://github.com/Dikei3333333/ahlcg-arknights-homebrew",
     "description": "0.5.23 · 塞雷娅、赫默、麦哲伦、缪尔赛思、伊芙利特。与旧版单人包共用卡号，请只启用合集。"
   },
@@ -99,7 +99,7 @@
         "is_unique": true,
         "double_sided": true,
         "traits": "学者. 漂泊者. 旅人.",
-        "text": "你以麦哲伦定制探险套组在场上开始游戏，<i>泛用型多功能测绘仪</i>面朝上。\n[reaction] 当龙腾无人机被附属到你所在地点时：你可以横置龙腾无人机。若如此做，你与所有敌人解除交战，且直到本轮结束，敌人不能与你交战，也不能攻击你。\n[elder_sign]效果：+0。重整所有龙腾无人机。",
+        "text": "你以麦哲伦定制探险套组在场上开始游戏，(<i>泛用型多功能测绘仪</i>)面朝上。\n[reaction] 当龙腾无人机被附属到你所在地点时： 你可以横置龙腾无人机。若如此做，你与所有敌人解除交战，且直到本轮结束，敌人不能与你交战，也不能攻击你。\n[elder_sign]效果：+0。重整所有龙腾无人机。",
         "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：流浪者卡牌（[rogue]）等级0-3，探求者卡牌（[seeker]）等级0-4，科学卡牌等级0-4，中立卡牌等级0-5，求生者卡牌（[survivor]）等级0最多五张。\n<b>牌库构筑需求</b>（不计入卡牌张数）：麦哲伦定制探险套组、信号干扰、3张龙腾无人机（不同模块各一张）、1张随机基础弱点。\n<b>牌库构建限制</b>：无<b>违法</b>卡牌。",
         "skill_willpower": 3,
         "skill_intellect": 4,
@@ -113,7 +113,8 @@
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/portrait-back.png",
         "back_name": "麦哲伦",
         "back_subname": "莱茵生命外勤专员",
-        "back_flavor": "莱茵生命科考专员麦哲伦，发现了一艘神秘的科研船？哇哇哇，你，你是罗德岛的博士吧，啊嗯……要不要加入我的探险队呢？很有趣的！\n我的无人机和咪波、西绪福斯、柯克西卡什么的，从操控原理上就不一样，使用数量有限制也是没有办法的事啊。不过，新的系统已经在开发了，过不了多久，哼哼哼，尽情期待吧！"
+        "back_flavor": "莱茵生命科考专员麦哲伦，发现了一艘神秘的科研船？哇哇哇，你，你是罗德岛的博士吧，啊嗯……要不要加入我的探险队呢？很有趣的！\n我的无人机和咪波、西绪福斯、柯克西卡什么的，从操控原理上就不一样，使用数量有限制也是没有办法的事啊。不过，新的系统已经在开发了，过不了多久，哼哼哼，尽情期待吧！",
+        "flavor": "无人机调试完毕，随时可以升空。"
       },
       {
         "code": "F2605B9C",
@@ -124,20 +125,24 @@
         "quantity": 1,
         "permanent": true,
         "is_unique": true,
-        "name": "麦哲伦定制探险套组 · A",
+        "name": "麦哲伦定制探险套组",
         "subname": "泛用型多功能测绘仪",
-        "text": "永久。麦哲伦专用。你获得+1[intellect]，+1[willpower]。\n[action] 横置：<b>调查</b>。调查一个与你所在地点连接的已揭示地点，如同你在该地点。若成功，在该地点额外发现1条线索。\n[free] 将麦哲伦定制探险套组翻面。",
-        "traits": "Item. Science. Tool.",
+        "text": "永久。麦哲伦专用。你获得+1[intellect]，+1[willpower]。\n[action]，横置：<b>调查</b>。调查一个与你所在地点连接的已揭示地点，如同你在该地点。如果成功调查则额外发现该地点1条线索。\n[free]：将麦哲伦定制探险套组翻面。",
+        "traits": "道具. 工具. 科学.",
         "restrictions": "investigator:001EEB6D",
         "double_sided": true,
-        "back_text": "永久。麦哲伦专用。你获得+1[intellect]，+1[willpower]。\n[free] 放飞无人机：将你游戏区中的一张龙腾无人机附属到你所在地点或连接地点中的一个已揭示地点。若该地点与未揭示地点相连，查看其中一个相连的未揭示地点的揭示面。\n[action] 搜寻无人机：横置并搜寻你的牌库，将一张龙腾无人机打出（支付其费用）。洗牌。\n[free] 将麦哲伦定制探险套组翻面。",
+        "back_text": "永久。麦哲伦专用。你获得+1[intellect]，+1[willpower]。\n[action]，横置：搜寻你的牌库，将一张龙腾无人机打出（支付其费用）。洗牌。\n[free]：将你游戏区中的一张龙腾无人机附属到你所在地点或连接地点中的一个已揭示地点。如果所附属地点有连接未揭示地点，查看一个连接的未揭示地点的揭示面。\n[free]：将麦哲伦定制探险套组翻面。",
         "position": 2,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/001.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/001.png",
-        "illustrator": "明日方舟",
+        "illustrator": "",
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/002.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/002.png",
-        "back_link": "F2605B9Cb"
+        "back_link": "F2605B9Cb",
+        "flavor": "无惧极寒与高压，毫米级精准。改良激光口一机多用，内置软件兼顾身心。极地探险的完美搭档。",
+        "back_flavor": "“装载四种模块：制冷迟滞、激光开采、武装打击……以及那个绝不允许外传的保密模块。”",
+        "back_name": "麦哲伦定制探险套组",
+        "back_subname": "龙腾式支援无人机操作平台"
       },
       {
         "code": "F2605B9Cb",
@@ -148,16 +153,17 @@
         "quantity": 1,
         "permanent": true,
         "is_unique": true,
-        "name": "麦哲伦定制探险套组 · B",
+        "name": "麦哲伦定制探险套组",
         "subname": "龙腾式支援无人机操作平台",
-        "text": "永久。麦哲伦专用。你获得+1[intellect]，+1[willpower]。\n[free] 放飞无人机：将你游戏区中的一张龙腾无人机附属到你所在地点或连接地点中的一个已揭示地点。若该地点与未揭示地点相连，查看其中一个相连的未揭示地点的揭示面。\n[action] 搜寻无人机：横置并搜寻你的牌库，将一张龙腾无人机打出（支付其费用）。洗牌。\n[free] 将麦哲伦定制探险套组翻面。",
-        "traits": "Item. Science. Tool.",
+        "text": "永久。麦哲伦专用。你获得+1[intellect]，+1[willpower]。\n[action]，横置：搜寻你的牌库，将一张龙腾无人机打出（支付其费用）。洗牌。\n[free]：将你游戏区中的一张龙腾无人机附属到你所在地点或连接地点中的一个已揭示地点。如果所附属地点有连接未揭示地点，查看一个连接的未揭示地点的揭示面。\n[free]：将麦哲伦定制探险套组翻面。",
+        "traits": "道具. 工具. 科学.",
         "restrictions": "investigator:001EEB6D",
         "position": 3,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/002.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/002.png",
         "illustrator": "明日方舟",
-        "hidden": true
+        "hidden": true,
+        "flavor": "“装载四种模块：制冷迟滞、激光开采、武装打击……以及那个绝不允许外传的保密模块。”"
       },
       {
         "code": "BB60B6E9",
@@ -169,15 +175,16 @@
         "permanent": false,
         "is_unique": false,
         "cost": 2,
-        "name": "龙腾无人机 · R23",
+        "name": "龙腾无人机",
         "subname": "R23高效制冷模块",
-        "text": "麦哲伦牌库专用。使用（3补给）。\n[free] 花费1补给，横置：<b>躲避</b>。可对本卡所附属地点的一名敌人进行，此敌人不需要与你交战，本次检定不使用[agility]，而使用[intellect]。\n[action] 横置本卡所附属地点的所有敌人，然后将这张卡弃掉。",
-        "traits": "Item. Science. Tool.",
+        "text": "麦哲伦牌库专用。使用（3补给）。\n[free]花费1补给，横置：<b>躲避</b>。可对本卡所附属的地点一个敌人进行，此敌人不需要与你交战，本次检定不使用[agility]，而使用[intellect]。\n[action]：横置本卡所附属的地点所有敌人，然后将这张卡弃掉。",
+        "traits": "道具. 工具. 科学.",
         "restrictions": "investigator:001EEB6D",
         "position": 4,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/003.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/003.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "flavor": ""
       },
       {
         "code": "A5391F78",
@@ -189,15 +196,16 @@
         "permanent": false,
         "is_unique": false,
         "cost": 3,
-        "name": "龙腾无人机 · LRBD",
+        "name": "龙腾无人机",
         "subname": "LRBD激光开采模块",
-        "text": "麦哲伦牌库专用。使用（4补给）。\n[free] 花费1补给，横置：对本卡所附属地点的一名敌人造成1点伤害或发现该地点1个线索。\n[action] 花费X补给，X至多为剩余补给数：对本卡所附属地点的一名敌人造成X点伤害或发现该地点X个线索，然后将这张卡弃掉。",
-        "traits": "Item. Science. Tool. Weapon.",
+        "text": "麦哲伦牌库专用。使用（4补给）\n[free]花费1补给，横置：对本卡所附属的地点一个敌人造成1点伤害或发现该地点1个线索。\n[action]花费X补给，X至多为剩余补给数：对本卡所附属的地点一个敌人造成X点伤害或发现该地点X个线索，然后将这张卡弃掉。",
+        "traits": "道具. 工具. 武器. 科学.",
         "restrictions": "investigator:001EEB6D",
         "position": 5,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/004.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/004.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "flavor": ""
       },
       {
         "code": "E903CB4E",
@@ -209,15 +217,16 @@
         "permanent": false,
         "is_unique": false,
         "cost": 4,
-        "name": "龙腾无人机 · 66号",
+        "name": "龙腾无人机",
         "subname": "66号武装打击模块",
-        "text": "麦哲伦牌库专用。使用（4补给）。\n[free] 花费1补给，横置：<b>攻击</b>。本次攻击造成的伤害+1，可以选择本卡所附属的地点的一个敌人（该敌人可以与你不在同一地点）。本次攻击不使用[combat]，而使用[intellect]。\n[action] 花费X补给，X至多为剩余补给数：对这张卡所附属地点所有敌人造成X点伤害，然后将这张卡弃掉。",
-        "traits": "Item. Science. Tool. Weapon.",
+        "text": "麦哲伦牌库专用。使用（4补给）。\n[free]花费1补给，横置：<b>攻击</b>。本次攻击造成的伤害+1，可以选择本卡所附属的地点的一个敌人（该敌人可以与你不在同一地点）。本次攻击不使用[combat]，而使用[intellect]。\n[action]花费X补给，X至多为剩余补给数：对这张卡所附属地点所有敌人造成X点伤害，然后将这张卡弃掉。",
+        "traits": "道具. 工具. 武器. 科学.",
         "restrictions": "investigator:001EEB6D",
         "position": 6,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/005.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/005.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "flavor": ""
       },
       {
         "code": "DF2638C3",
@@ -229,11 +238,13 @@
         "deck_limit": 1,
         "quantity": 1,
         "restrictions": "investigator:001EEB6D",
-        "text": "显现 — 将麦哲伦定制探险套组翻至（<i>泛用型多功能测绘仪</i>）面，将此卡加入威胁区。\n此卡在威胁区时，无法将麦哲伦定制探险套组翻至（<i>龙腾式支援无人机操作平台</i>）面，所有龙腾无人机的印刷文本视为空白（特性除外）。\n[action]：检定[intellect]（6）。若成功，将本卡移出游戏。若场上有龙腾无人机，随机将其中一张移出游戏。",
+        "text": "<b>显现</b> - 将麦哲伦定制探险套组翻至（<i>泛用型多功能测绘仪</i>）面，将此卡加入威胁区。\n此卡在威胁区时，无法将麦哲伦定制探险套组翻至（<i>龙腾式支援无人机操作平台</i>）面，所有龙腾无人机的印刷文本视为空白（特性除外）。\n[action]：检定[intellect]（6）。若成功，将本卡移出游戏。若场上有龙腾无人机，随机将其中一张移出游戏。",
         "position": 7,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/weakness.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/weakness.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "traits": "局势.",
+        "flavor": ""
       },
       {
         "code": "63F18C15",
@@ -320,7 +331,7 @@
         "is_unique": true,
         "double_sided": true,
         "traits": "监守. 学者. 医师.",
-        "text": "你开始游戏时把“盾牌”（源石技艺法杖）放置入场。\n同地的其他调查员可以优先将非直接伤害或恐惧分配给你。家庭关系在你威胁区时，此效果与下列反应失效。\n[reaction] 每轮一次，当伤害分配给你的调查员卡时，取消其中1点。若来源为同地敌人，可以对其造成1点伤害。\n[elder_sign]效果：+2。为你所在地点的每位调查员和每个盟友支援各治疗1点伤害。这些调查员各获得2资源并抽1张牌。",
+        "text": "你开始游戏时把“盾牌”（源石技艺法杖）放置入场。\n任何非直接伤害或恐惧在分配到你所在地点的其他调查员卡牌之前，可以先分配给你。\n[reaction]在伤害分配给你时：取消该伤害中的1点。若伤害来源为当前地点的敌人，你可以对其造成1点伤害。（每轮一次）\n[elder_sign]：+2，治愈你所在地点的所有调查员和<i>盟友</i>支援1点伤害，且你所在地点的所有调查员获得2资源，抽1张牌。",
         "back_text": "<b>牌库卡牌张数</b>：35。\n<b>牌库构筑选项</b>：守卫者卡牌（[guardian]）等级0-5，探求者卡牌（[seeker]）等级0-2，<b>洞察</b>卡牌等级0-2，<b>策略</b>卡牌等级0-2，中立卡牌等级0-5，流浪者（[rogue]）和/或生存者（[survivor]）等级0最多5张。\n<b>牌库构筑需求</b>（不计入卡牌张数）：“盾牌”、家庭关系、1张随机基础弱点。",
         "skill_willpower": 3,
         "skill_intellect": 4,
@@ -334,7 +345,8 @@
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/portrait-back.png",
         "back_name": "塞雷娅",
         "back_subname": "前莱茵生命防卫科主任",
-        "back_flavor": "“塞雷娅，原莱茵生命研究所实验组成员。至于现在……为了让偏离传统的事物回归正途，我需要罗德岛的协助。”\n“当塞雷娅女士举起盾牌时，她不是在保护身后的干员，她是在保护整支小队。”\n“塞雷娅是我在莱茵生命时的同事，在医疗领域很有权威性，但是她没有成为医疗干员，推测原因，她太硬了。”"
+        "back_flavor": "“塞雷娅，原莱茵生命研究所实验组成员。至于现在……为了让偏离传统的事物回归正途，我需要罗德岛的协助。”\n“当塞雷娅女士举起盾牌时，她不是在保护身后的干员，她是在保护整支小队。”\n“塞雷娅是我在莱茵生命时的同事，在医疗领域很有权威性，但是她没有成为医疗干员，推测原因，她太硬了。”",
+        "flavor": "风暴中，唯保守者屹立不倒。"
       },
       {
         "code": "43194663",
@@ -348,13 +360,14 @@
         "slot": "Hand",
         "name": "“盾牌”",
         "subname": "源石技艺法杖",
-        "text": "永久。塞雷娅牌库专用。使用（0充能）。\n强制 — 你的回合结束时，若钙质化不在你的手牌中，补充1充能。若钙质化在场，改为从钙质化上移除1充能。\n[free] 花费3充能：从你的绑定卡牌中找出钙质化，加入你的手牌。\n[action] <b>攻击</b>。本次攻击你获得+1[combat]且忽略反击。若成功，你可以横置“盾牌”或花费1充能，使本次攻击造成的伤害+1。",
-        "traits": "Item. Weapon. Melee. Warden.",
+        "text": "永久。塞雷娅牌库专用。使用（0充能）。\n<b>强制</b> - 在你的回合结束时且钙质化不在手牌中时：补充1充能。若钙质化在场，则改为不补充充能且移除钙质化上的1充能。\n[free]使用3充能，并查找你的绑定卡牌：找出钙质化并加入你的手牌。\n[action]：<b>攻击</b>。你本次攻击得到+1[combat]且忽略反击关键词。如果攻击成功，你可以横置“盾牌”或使用1充能以使本次攻击造成伤害+1。",
+        "traits": "道具. 武器. 近战. 守护.",
         "restrictions": "investigator:63F18C15",
         "position": 9,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/001.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/001.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "flavor": ""
       },
       {
         "code": "3EC5E304",
@@ -368,14 +381,15 @@
         "cost": 0,
         "name": "钙质化",
         "subname": "",
-        "text": "绑定（“盾牌”）。使用（3充能）。若钙质化上没有充能，将其弃掉。\n[reaction] 你所在地点或任意连接地点的敌人受到其他来源的伤害后：使其额外受到1点伤害。\n强制 — 敌人阶段中，猎手敌人不可移动。\n当钙质化将进入你的弃牌堆或被洗入你的牌库时，改为将其放回场外的绑定卡牌中。",
-        "traits": "Spell. Warden.",
+        "text": "绑定（“盾牌”）。使用（3充能）。如果钙质化上没有充能，将其弃掉。\n[reaction]当前地点或任意连接地点的敌人受到伤害后：使其额外受到1点伤害。\n<b>强制</b> - 敌人阶段中猎手敌人不可移动。\n在钙质化将要进入你的弃牌堆，或被混洗入你的牌库时，不将其放入，改为将其放在一边，位于场外(和你的绑定卡牌一起)。",
+        "traits": "法术. 守护.",
         "skill_wild": 4,
         "position": 10,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/002.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/002.png",
         "illustrator": "明日方舟",
-        "bonded_to": "“盾牌”"
+        "bonded_to": "“盾牌”",
+        "flavor": ""
       },
       {
         "code": "5AA84167",
@@ -387,11 +401,13 @@
         "deck_limit": 1,
         "quantity": 1,
         "restrictions": "investigator:63F18C15",
-        "text": "显现 — 放入你的威胁区。你不能替其他调查员承伤或承受恐惧，且不能发动调查员卡上的反应。\n强制 — 你所在地点有调查员受到伤害或恐惧后，横置本卡：你受到1点直接伤害和1点直接恐惧。\n[action][action] 弃掉本卡。",
+        "text": "塞雷娅牌库专用。\n<b>显现</b> - 放入你的威胁区。\n当此卡在你的威胁区时，当前地点其他调查员所受伤害不能因调查员效果分配给你，你也不能激活调查员的[reaction]能力。\n<b>强制</b> - 当你所在地点有调查员受到伤害或恐惧后，横置此卡：你受到1点直接伤害和1点直接恐惧。\n[action][action]：弃掉家庭关系。",
         "position": 11,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/weakness.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/weakness.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "traits": "局势.",
+        "flavor": ""
       },
       {
         "code": "62F1B7A4",
@@ -485,7 +501,7 @@
         "is_unique": true,
         "double_sided": true,
         "traits": "医师. 学者.",
-        "text": "当你打出带有“治愈……伤害”字样的卡牌时，你可以选择以下一项（每阶段限一次）：\n· 打出此卡所需资源消耗-2。\n· 此卡获得快速。\n[reaction] 当你治愈另一名调查员后，该调查员可以向你支付至多2资源。每支付1资源，为其额外治愈1点伤害或恐惧（由你自由分配）。\n[elder_sign]：+2。你可以移动到任意一名其他调查员所在的已揭示地点。",
+        "text": "当你打出带有“治愈……伤害”字样的卡牌时，你可以选择以下一项（每阶段限一次）：\n·打出此卡所需资源消耗-2\n·此卡获得快速\n[reaction]当你治愈另一名调查员后，该调查员可以向你支付至多2资源。每支付1资源，为其额外治愈1点伤害或恐惧（由你自由分配）。\n[elder_sign]：+2。你可以移动到任意一名其他调查员所在的已揭示地点。",
         "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：探求者卡牌（[seeker]）等级0-3，中立卡牌等级0-5，带有“治愈……伤害”字样的卡牌等级0-5，其他等级0-1的任意卡牌最多10张。\n<b>牌库构筑需求</b>（不计入卡牌张数）：医疗探机，无处安放的守护，1张随机基础弱点。\n<b>牌库构建限制</b>：无<b>违法</b>卡牌。",
         "skill_willpower": 3,
         "skill_intellect": 4,
@@ -499,7 +515,8 @@
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/portrait-back.png",
         "back_name": "奥利维亚·赫默",
         "back_subname": "莱茵生命研究员",
-        "back_flavor": "“奥利维亚·赫默，莱茵生命医学研究所的源石研究者。清除这个世界上所有的矿石病，这是我的愿望，即使为此面临生命危险也不会改变。”\n赫默，莱茵生命有限公司源石有关项目研究员，曾主管数项未知应用研究，同期亦主持数个矿石病临床试验项目。现于罗德岛为多项行动提供战场医疗救护服务。"
+        "back_flavor": "“奥利维亚·赫默，莱茵生命医学研究所的源石研究者。清除这个世界上所有的矿石病，这是我的愿望，即使为此面临生命危险也不会改变。”\n赫默，莱茵生命有限公司源石有关项目研究员，曾主管数项未知应用研究，同期亦主持数个矿石病临床试验项目。现于罗德岛为多项行动提供战场医疗救护服务。",
+        "flavor": "保持冷静，别慌张。\n我会治好你的。"
       },
       {
         "code": "729323BE",
@@ -515,13 +532,14 @@
         "skill_wild": 1,
         "name": "医疗探机",
         "subname": "远程治疗无人机",
-        "text": "奥利维亚·赫默牌库专用。使用（8补给）。\n[free] 横置并花费2补给：医疗探机所在地点的每位调查员各治愈1点伤害或1点恐惧。\n[action] 将医疗探机附属到任意已揭示地点。若已附属，你可以将其收回自己的游戏区。\n医疗探机附属到地点时，原控制者仍可触发其所有能力。",
-        "traits": "Tool. Item. Science.",
+        "text": "奥利维亚·赫默牌库专用。使用（8补给）\n[free]横置并花费2份补给：为当前地点所有调查员治愈1点伤害或恐惧。\n[action]：将其附属到场上任意已揭示地点。若已附属，则可将其重新放置到你的控制之下。\n这张卡被附属到场上任意已揭示地点，其原控制者仍可触发文本描述的所有效果。",
+        "traits": "工具. 道具. 科学.",
         "restrictions": "investigator:62F1B7A4",
         "position": 13,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/001.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/001.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "flavor": ""
       },
       {
         "code": "43BFD489",
@@ -533,11 +551,13 @@
         "deck_limit": 1,
         "quantity": 1,
         "restrictions": "investigator:62F1B7A4",
-        "text": "显现 — 将“无处安放的守护”放置在你威胁区中。\n强制 — 当你打出带有“治愈……伤害”字样的卡牌时，额外花费1个行动。你不能触发你调查员卡上的响应能力。\n强制 — 在你的回合结束时，若本卡在场期间你本回合未治愈过任何调查员，受到1点直接恐惧。\n[action]：检定[willpower](4)。如果你检定成功，弃掉无处安放的守护。",
+        "text": "<b>显现</b> - 将“无处安放的守护”放置在你威胁区中。\n<b>强制</b> - 当你打出带有“治愈……伤害”字样的卡牌时，额外花费1个行动。你不能触发你调查员卡上的响应能力。\n<b>强制</b> - 在你的回合结束时，若本卡在场期间你本回合未治愈过任何调查员，受到1点直接恐惧。\n[action]：检定[willpower](4)。如果你检定成功，弃掉无处安放的守护。",
         "position": 14,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/weakness.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/weakness.png",
-        "illustrator": "明日方舟"
+        "illustrator": "明日方舟",
+        "traits": "缺陷.",
+        "flavor": ""
       },
       {
         "code": "09514313",
@@ -612,7 +632,7 @@
         "deck_requirements": "size:30, card:F95DE796, card:A9498623, random:subtype:basicweakness",
         "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：潜修者卡牌（[mystic]）等级0-4，<b>科学</b>卡牌等级0-5，技能检定图标带有[wild]的技能卡等级0-5，技能检定图标带有[wild]的支援与事件卡等级0-2，中立卡牌等级0-5。\n<b>牌库构筑需求</b>（不计入卡牌张数）：1张流形、1张干涸、1张随机基础弱点。\n<b>游戏设置时</b>：将额外2张流形放在一边。这两张牌不计入牌库卡牌张数。",
         "name": "缪尔赛思",
-        "text": "游戏开始时，将1张流形放置入场。场上每有1个流形，你就获得+1[willpower]、+1[intellect]、+1[combat]、+1[agility]。\n每位莱茵生命调查员每回合打出第一张牌时，可以少支付1资源。\n[free] 从你控制的一个流形上移除3个水滴：从场外将一张流形放置于你的游戏区域中。（场上最多有3个流形。）\n[elder_sign]：+2。你可以为1个流形重新指定模仿对象，同时移除其上的所有伤害和恐惧。",
+        "text": "你在游戏开始时将流形放置入场。每有一个流形在场你获得+1[willpower]，+1[intellect]，+1[combat]，+1[agility]。\n每位莱茵生命所属调查员在每回合打出的第一张卡牌资源费用消耗可以减少1点。\n[free]，从你控制的一个流形上移除3个水滴：从场外将一张流形放置于你的游戏区域中。（场上最多三个流形）\n[elder_sign]：+2，可以为一个流形重新指定参考对象（同时移除其上的所有伤害和恐惧。）。",
         "is_unique": true,
         "double_sided": true,
         "subname": "莱茵生命生态科主任",
@@ -623,12 +643,13 @@
         "position": 15,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/100front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/portrait.png",
-        "illustrator": "明日方舟",
+        "illustrator": "NoriZC",
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/100back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/portrait-back.png",
         "back_name": "缪尔赛思",
         "back_subname": "莱茵生命生态科主任",
-        "back_flavor": "缪尔赛思，莱茵生命生态科主任，哥伦比亚生命科学与环境科学领域专家，在特里蒙事件中与罗德岛取得联系，后与罗德岛签订长期合作条款，与生物工程研究室开展多项联合科研项目，并作为先锋干员参与相关作战任务。"
+        "back_flavor": "缪尔赛思，莱茵生命生态科主任，哥伦比亚生命科学与环境科学领域专家，在特里蒙事件中与罗德岛取得联系，后与罗德岛签订长期合作条款，与生物工程研究室开展多项联合科研项目，并作为先锋干员参与相关作战任务。",
+        "flavor": ""
       },
       {
         "code": "F95DE796",
@@ -642,13 +663,14 @@
         "permanent": false,
         "is_unique": false,
         "name": "流形",
-        "text": "强制 — 入场时，选择另一位调查员（单人局选择自己）。记录其当前四项属性。流形的生命与神智上限各为其对应上限的一半（向下取整）。将流形放在你所在或相连的一个已揭示地点。\n敌人阶段，猎手移动时，视为流形所在地点有一位调查员。同地调查员可以将敌人攻击造成的非直接伤害或恐惧分配给流形。\n打出卡牌时，你可以视为位于流形所在地点，并与该处所有敌人交战。执行下述行动时，视为你位于流形所在地点，并与该处所有敌人交战。\n[action] 令流形移动、攻击、调查或躲避。若进行检定，以记录的对应属性为基础技能值。行动结束后，在流形上放置一个资源，作为水滴（从供应堆拿取）。",
+        "text": "<b>强制</b> - 入场时，选择另一位调查员（单人局选择自己）。记录其当前四项属性。流形的生命与神智上限各为其对应上限的一半（向下取整）。将流形放在你所在或相连的一个已揭示地点。\n敌军阶段，猎手移动时，视为流形所在地点有一位调查员。同地调查员可以将敌人攻击造成的非直接伤害或恐惧分配给流形。\n打出卡牌时，你可以视为位于流形所在地点，并与该处所有敌人交战。执行下述行动时，视为你位于流形所在地点，并与该处所有敌人交战。\n[action]：令流形<b>移动</b>、<b>攻击</b>、<b>调查</b>或<b>躲避</b>。若进行检定，以记录的对应属性为基础技能值。行动结束后，在流形上放置一个资源，作为水滴（从供应堆拿取）。",
         "subname": "一滴水珠",
-        "traits": "液体，固体也行",
+        "traits": "液体. 固体也行.",
         "position": 16,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/001front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/001front.png",
-        "illustrator": "明日方舟"
+        "illustrator": "GPT Astra",
+        "flavor": ""
       },
       {
         "code": "A9498623",
@@ -660,12 +682,13 @@
         "restrictions": "investigator:09514313",
         "subtype_code": "weakness",
         "name": "干涸",
-        "text": "显现 — 将干涸放入你的威胁区：随机弃掉你控制的一个流形，从你控制的每个流形上各移除2个水滴，在你控制的每个流形上放置伤害和恐惧直到剩余值均为1。\n干涸在你的威胁区时，你不能从场外将流形放置入场，所有流形执行技能检定时将记录技能值视为2。\n[action] 若你与一个由你控制的流形位于同一地点，或你未控制任何流形，弃掉干涸。",
-        "traits": "环境",
+        "text": "<b>显现</b> - 将干涸放入你的威胁区：随机弃掉你控制的一个流形，从你控制的每个流形上各移除2个水滴，在你控制的每个流形上放置伤害和恐惧直到剩余值均为1。\n干涸在你的威胁区时，你不能从场外将流形放置入场，所有流形执行技能检定时将记录技能值视为2。\n[action]：若你与一个由你控制的流形位于同一地点，或你未控制任何流形，弃掉干涸。",
+        "traits": "环境.",
         "position": 17,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/101front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/101front.png",
-        "illustrator": "明日方舟"
+        "illustrator": "GPT Astra",
+        "flavor": ""
       },
       {
         "code": "3A4BC4C3",
@@ -725,12 +748,13 @@
         "position": 18,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/100front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/portrait.png",
-        "illustrator": "明日方舟",
+        "illustrator": "NoriZC",
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/100back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/portrait-back.png",
         "back_name": "伊芙利特",
         "back_subname": "前莱茵生命医疗对象",
-        "back_flavor": "伊芙利特，前莱茵生命医疗对象，重度感染者。拥有极高的源石适应性，伴随有多发性点火现象。进入莱茵生命前的履历缺失。现于罗德岛接受治疗，由医疗干员赫默担任监护与担保人。\n“每个孩子都曾偷偷描画过自己未来想成为的模样，而伊芙利特早已遇到那样一个人，对方是孩子的英雄，是安全感的象征，是她努力想要成为，甚至超越的人。而现在，她还在窃喜于能与其并肩作战，期许自己能够成为那个人最好的后盾。”"
+        "back_flavor": "伊芙利特，前莱茵生命医疗对象，重度感染者。拥有极高的源石适应性，伴随有多发性点火现象。进入莱茵生命前的履历缺失。现于罗德岛接受治疗，由医疗干员赫默担任监护与担保人。\n“每个孩子都曾偷偷描画过自己未来想成为的模样，而伊芙利特早已遇到那样一个人，对方是孩子的英雄，是安全感的象征，是她努力想要成为，甚至超越的人。而现在，她还在窃喜于能与其并肩作战，期许自己能够成为那个人最好的后盾。”",
+        "flavor": ""
       },
       {
         "code": "5CE083C3",
@@ -740,17 +764,18 @@
         "faction_code": "survivor",
         "deck_limit": 1,
         "quantity": 1,
-        "traits": "Item. Weapon. Firearm.",
+        "traits": "道具. 武器. 枪械.",
         "restrictions": "investigator:3A4BC4C3",
         "permanent": true,
         "slot": "Hand x2",
         "name": "火焰放射器",
         "subname": "W-0502",
-        "text": "永久。仅限伊芙利特牌库。\n[free] 在你的回合期间，花费1资源：选择一条从你所在地点开始，由至多3个不同的已揭示地点组成的连续路线（相邻地点须相连）。该路线持续至本轮结束或你离开起点（每轮仅限一次）。该路线上的敌人战斗值-2（精英敌人则为-1）。\n[action] 将1张「燃料」面朝下附属到本卡：<b>攻击</b>。选择该路线上一个敌人。本次攻击造成+1伤害。若成功，对该路线上其他所有敌人各造成1点伤害。在此次检定前，你可以额外将1张「燃料」面朝下附属到本卡并受到1点直接伤害，使上述两项伤害各+1。\n[free] 查看火线与燃料：火线生效期间，在你的回合内、技能检定外查看覆盖地点和剩余燃料数量。",
+        "text": "永久。仅限伊芙利特牌库。\n[free]在你的回合期间，花费1资源：选择一条从你所在地点开始，由至多3个不同的已揭示地点组成的连续连接路线。该路线持续至本轮结束或你离开起点（每轮仅限一次）。该路线上的敌人战斗值-2（精英敌人则为-1）。\n[action]将1张「燃料」面朝下附属到本卡：<b>攻击</b>。选择该路线上一个敌人。本次攻击造成+1伤害。若成功，对该路线上其他所有敌人各造成1点伤害。在此次检定前，你可以额外将1张「燃料」面朝下附属到本卡并受到1点直接伤害，使上述两项伤害各+1。",
         "position": 19,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/001front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/001front.png",
-        "illustrator": "明日方舟"
+        "illustrator": "GPT Astra",
+        "flavor": ""
       },
       {
         "code": "800B5CDA",
@@ -760,7 +785,7 @@
         "faction_code": "neutral",
         "deck_limit": 1,
         "quantity": 1,
-        "traits": "Monster. Elite. RhineIfritBalrog.",
+        "traits": "怪物. 精英. 炎魔.",
         "restrictions": "investigator:3A4BC4C3",
         "subtype_code": "weakness",
         "enemy_fight": 4,
@@ -771,11 +796,12 @@
         "victory": 0,
         "name": "内心的恐惧",
         "subname": "燃烧的另一个我",
-        "text": "猎手。猎物 — 仅限伊芙利特。\n内心的恐惧获得+X生命值。X为伊芙利特的「燃料」数量，最多为4。\n当内心的恐惧在场时，伊芙利特不能将「燃料」加入手牌。\n强制 — 在伊芙利特对内心的恐惧造成伤害后：随机将1张「燃料」面朝下附属到内心的恐惧。\n强制 — 当内心的恐惧离场时：将附属到本卡的所有牌洗入对应持有者的牌库。",
+        "text": "猎手。<b>猎物</b> - 仅限伊芙利特。\n内心的恐惧获得+X生命值。X为伊芙利特的「燃料」数量。（最多+4。）\n当内心的恐惧在场时，伊芙利特不能将「燃料」加入手牌。\n<b>强制</b> - 在伊芙利特对内心的恐惧造成伤害后：随机将1张「燃料」面朝下附属到内心的恐惧。\n<b>强制</b> - 当内心的恐惧离场时：将附属到本卡的所有牌洗入对应持有者的牌库。",
         "position": 20,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/101front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/101front.png",
-        "illustrator": "明日方舟"
+        "illustrator": "GPT Astra",
+        "flavor": "“赫默……我好像又听到那个声音了。”"
       },
       {
         "code": "3EE5E08D",
@@ -790,11 +816,12 @@
         "permanent": true,
         "name": "余烬",
         "subname": "尚未熄灭的火种",
-        "text": "永久。伊芙利特牌库专用。\n当你拥有的牌将被移出游戏时，若其不具有显现能力，改为将其面朝上附属到本卡。这些牌称为「燃料」。\n[action] 打出燃料（选牌不消耗行动）\n每轮一次，你可以打出1张「燃料」，如同它在你的弃牌堆中。仅可选择当前能从弃牌堆打出的牌，仍须支付其费用。\n[action] 取回燃料\n将1张「燃料」加入手牌。\n[free] 免费取回\n每轮一次，若你本轮击败过敌人，可以忽略上述取回能力的行动费用。",
+        "text": "永久。伊芙利特牌库专用。\n当你拥有的牌将被移出游戏时，若其不具有显现能力，改为将其面朝上附属到本卡。这些牌称为「燃料」。\n每轮一次，你可以从「燃料」中打出1张牌，如同它在你的弃牌堆中。\n[action]：将1张「燃料」加入手牌。每轮一次，若你本轮击败过敌人，你可以忽略该能力的行动费用。",
         "position": 21,
         "image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/002front.png",
         "thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/002front.png",
-        "illustrator": "明日方舟"
+        "illustrator": "GPT AStra",
+        "flavor": ""
       }
     ],
     "packs": [
