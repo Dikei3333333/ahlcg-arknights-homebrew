@@ -8,7 +8,7 @@
     ],
     "author": "Dikei",
     "status": "final",
-    "date_updated": "2026-12-24T09:47:52.897527Z",
+    "date_updated": "2026-12-24T09:57:03.397067Z",
     "external_link": "https://github.com/Dikei3333333/ahlcg-arknights-homebrew",
     "description": "0.5.23 · 塞雷娅、赫默、麦哲伦、缪尔赛思、伊芙利特。与旧版单人包共用卡号，请只启用合集。"
   },
@@ -98,9 +98,9 @@
         "subname": "莱茵生命外勤专员",
         "is_unique": true,
         "double_sided": true,
-        "traits": "Scholar. Wayfarer. Traveller.",
+        "traits": "学者. 漂泊者. 旅人.",
         "text": "你以麦哲伦定制探险套组在场上开始游戏，<i>泛用型多功能测绘仪</i>面朝上。\n[reaction] 当龙腾无人机被附属到你所在地点时：你可以横置龙腾无人机。若如此做，你与所有敌人解除交战，且直到本轮结束，敌人不能与你交战，也不能攻击你。\n[elder_sign]效果：+0。重整所有龙腾无人机。",
-        "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：流浪者卡牌（[rogue]）等级0-3，探求者卡牌（[seeker]）等级0-4，科学卡牌等级0-4，中立卡牌等级0-5，求生者卡牌（[survivor]）等级0最多五张。\n\n<b>牌库构筑限制</b>：无<b>违法</b>卡牌。\n<b>牌库构筑需求：</b>麦哲伦定制探险套组 · A、龙腾无人机 · R23、龙腾无人机 · LRBD、龙腾无人机 · 66号、信号干扰、1张随机基础弱点。",
+        "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：流浪者卡牌（[rogue]）等级0-3，探求者卡牌（[seeker]）等级0-4，科学卡牌等级0-4，中立卡牌等级0-5，求生者卡牌（[survivor]）等级0最多五张。\n<b>牌库构筑需求</b>（不计入卡牌张数）：麦哲伦定制探险套组、信号干扰、3张龙腾无人机（不同模块各一张）、1张随机基础弱点。\n<b>牌库构建限制</b>：无<b>违法</b>卡牌。",
         "skill_willpower": 3,
         "skill_intellect": 4,
         "skill_combat": 2,
@@ -112,7 +112,8 @@
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/investigator-back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmag/portrait-back.png",
         "back_name": "麦哲伦",
-        "back_subname": "莱茵生命外勤专员"
+        "back_subname": "莱茵生命外勤专员",
+        "back_flavor": "莱茵生命科考专员麦哲伦，发现了一艘神秘的科研船？哇哇哇，你，你是罗德岛的博士吧，啊嗯……要不要加入我的探险队呢？很有趣的！\n我的无人机和咪波、西绪福斯、柯克西卡什么的，从操控原理上就不一样，使用数量有限制也是没有办法的事啊。不过，新的系统已经在开发了，过不了多久，哼哼哼，尽情期待吧！"
       },
       {
         "code": "F2605B9C",
@@ -318,9 +319,9 @@
         "subname": "前莱茵生命防卫科主任",
         "is_unique": true,
         "double_sided": true,
-        "traits": "Warden. Scholar. Medic.",
+        "traits": "监守. 学者. 医师.",
         "text": "你开始游戏时把“盾牌”（源石技艺法杖）放置入场。\n同地的其他调查员可以优先将非直接伤害或恐惧分配给你。家庭关系在你威胁区时，此效果与下列反应失效。\n[reaction] 每轮一次，当伤害分配给你的调查员卡时，取消其中1点。若来源为同地敌人，可以对其造成1点伤害。\n[elder_sign]效果：+2。为你所在地点的每位调查员和每个盟友支援各治疗1点伤害。这些调查员各获得2资源并抽1张牌。",
-        "back_text": "<b>牌库卡牌张数</b>：35。\n<b>牌库构筑选项</b>：守卫者卡牌（[guardian]）等级0-5，探求者卡牌（[seeker]）等级0-2，<b>洞察</b>卡牌等级0-2，<b>策略</b>卡牌等级0-2，中立卡牌等级0-5，流浪者卡牌（[rogue]）和/或求生者卡牌（[survivor]）等级0合计最多5张。\n<b>牌库构筑需求：</b>“盾牌”、家庭关系、1张随机基础弱点。",
+        "back_text": "<b>牌库卡牌张数</b>：35。\n<b>牌库构筑选项</b>：守卫者卡牌（[guardian]）等级0-5，探求者卡牌（[seeker]）等级0-2，<b>洞察</b>卡牌等级0-2，<b>策略</b>卡牌等级0-2，中立卡牌等级0-5，流浪者（[rogue]）和/或生存者（[survivor]）等级0最多5张。\n<b>牌库构筑需求</b>（不计入卡牌张数）：“盾牌”、家庭关系、1张随机基础弱点。",
         "skill_willpower": 3,
         "skill_intellect": 4,
         "skill_combat": 5,
@@ -332,7 +333,8 @@
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/investigator-back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsar/portrait-back.png",
         "back_name": "塞雷娅",
-        "back_subname": "前莱茵生命防卫科主任"
+        "back_subname": "前莱茵生命防卫科主任",
+        "back_flavor": "“塞雷娅，原莱茵生命研究所实验组成员。至于现在……为了让偏离传统的事物回归正途，我需要罗德岛的协助。”\n“当塞雷娅女士举起盾牌时，她不是在保护身后的干员，她是在保护整支小队。”\n“塞雷娅是我在莱茵生命时的同事，在医疗领域很有权威性，但是她没有成为医疗干员，推测原因，她太硬了。”"
       },
       {
         "code": "43194663",
@@ -482,9 +484,9 @@
         "subname": "莱茵生命研究员",
         "is_unique": true,
         "double_sided": true,
-        "traits": "Medic. Scholar.",
+        "traits": "医师. 学者.",
         "text": "当你打出带有“治愈……伤害”字样的卡牌时，你可以选择以下一项（每阶段限一次）：\n· 打出此卡所需资源消耗-2。\n· 此卡获得快速。\n[reaction] 当你治愈另一名调查员后，该调查员可以向你支付至多2资源。每支付1资源，为其额外治愈1点伤害或恐惧（由你自由分配）。\n[elder_sign]：+2。你可以移动到任意一名其他调查员所在的已揭示地点。",
-        "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：探求者卡牌（[seeker]）等级0-3，中立卡牌等级0-5，带有“治愈……伤害”字样的卡牌等级0-5，其他等级0-1的任意卡牌最多10张。\n\n<b>牌库构筑限制</b>：无<b>违法</b>卡牌。\n<b>牌库构筑需求：</b>医疗探机、无处安放的守护、1张随机基础弱点。",
+        "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：探求者卡牌（[seeker]）等级0-3，中立卡牌等级0-5，带有“治愈……伤害”字样的卡牌等级0-5，其他等级0-1的任意卡牌最多10张。\n<b>牌库构筑需求</b>（不计入卡牌张数）：医疗探机，无处安放的守护，1张随机基础弱点。\n<b>牌库构建限制</b>：无<b>违法</b>卡牌。",
         "skill_willpower": 3,
         "skill_intellect": 4,
         "skill_combat": 1,
@@ -496,7 +498,8 @@
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/investigator-back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinsil/portrait-back.png",
         "back_name": "奥利维亚·赫默",
-        "back_subname": "莱茵生命研究员"
+        "back_subname": "莱茵生命研究员",
+        "back_flavor": "“奥利维亚·赫默，莱茵生命医学研究所的源石研究者。清除这个世界上所有的矿石病，这是我的愿望，即使为此面临生命危险也不会改变。”\n赫默，莱茵生命有限公司源石有关项目研究员，曾主管数项未知应用研究，同期亦主持数个矿石病临床试验项目。现于罗德岛为多项行动提供战场医疗救护服务。"
       },
       {
         "code": "729323BE",
@@ -545,7 +548,7 @@
         "quantity": 1,
         "health": 6,
         "sanity": 6,
-        "traits": "Scholar. Talent.",
+        "traits": "学者. 天选.",
         "deck_options": [
           {
             "id": "1",
@@ -607,7 +610,7 @@
           }
         ],
         "deck_requirements": "size:30, card:F95DE796, card:A9498623, random:subtype:basicweakness",
-        "back_text": "牌库大小为30张。潜修者0–4级、科学0–5级、带万能图标的技能卡0–5级、带万能图标的支援与事件卡0–2级、中立0–5级。必带流形、干涸和随机基础弱点各1张。另将2张流形放在一边。",
+        "back_text": "<b>牌库卡牌张数</b>：30。\n<b>牌库构筑选项</b>：潜修者卡牌（[mystic]）等级0-4，<b>科学</b>卡牌等级0-5，技能检定图标带有[wild]的技能卡等级0-5，技能检定图标带有[wild]的支援与事件卡等级0-2，中立卡牌等级0-5。\n<b>牌库构筑需求</b>（不计入卡牌张数）：1张流形、1张干涸、1张随机基础弱点。\n<b>游戏设置时</b>：将额外2张流形放在一边。这两张牌不计入牌库卡牌张数。",
         "name": "缪尔赛思",
         "text": "游戏开始时，将1张流形放置入场。场上每有1个流形，你就获得+1[willpower]、+1[intellect]、+1[combat]、+1[agility]。\n每位莱茵生命调查员每回合打出第一张牌时，可以少支付1资源。\n[free] 从你控制的一个流形上移除3个水滴：从场外将一张流形放置于你的游戏区域中。（场上最多有3个流形。）\n[elder_sign]：+2。你可以为1个流形重新指定模仿对象，同时移除其上的所有伤害和恐惧。",
         "is_unique": true,
@@ -624,7 +627,8 @@
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/100back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinmu/portrait-back.png",
         "back_name": "缪尔赛思",
-        "back_subname": "莱茵生命生态科主任"
+        "back_subname": "莱茵生命生态科主任",
+        "back_flavor": "缪尔赛思，莱茵生命生态科主任，哥伦比亚生命科学与环境科学领域专家，在特里蒙事件中与罗德岛取得联系，后与罗德岛签订长期合作条款，与生物工程研究室开展多项联合科研项目，并作为先锋干员参与相关作战任务。"
       },
       {
         "code": "F95DE796",
@@ -671,7 +675,7 @@
         "faction_code": "survivor",
         "deck_limit": 1,
         "quantity": 1,
-        "traits": "Chosen. Cursed.",
+        "traits": "天选. 诅咒萦绕.",
         "health": 6,
         "sanity": 8,
         "deck_options": [
@@ -709,7 +713,7 @@
           }
         ],
         "deck_requirements": "size:40, card:5CE083C3, card:800B5CDA, card:3EE5E08D, random:subtype:basicweakness",
-        "back_text": "牌库大小为40张。求生者和中立0–5级，含「从游戏中移除」或「移出游戏」的牌0–3级。另带余烬、火焰放射器、内心的恐惧和随机基础弱点各1张。",
+        "back_text": "<b>牌库卡牌张数</b>：40。\n<b>牌库构筑选项</b>：求生者卡牌（[survivor]）等级0-5，中立卡牌等级0-5，带有「从游戏中移除」或「移出游戏」的卡牌等级0-3。\n<b>牌库构筑需求</b>（不计入卡牌张数）：1张余烬，1张火焰放射器，1张内心的恐惧，1张随机基础弱点。",
         "skill_willpower": 2,
         "skill_intellect": 2,
         "skill_combat": 5,
@@ -725,7 +729,8 @@
         "back_image_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/100back.png",
         "back_thumbnail_url": "https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/assets/rhine/rheinifrit/portrait-back.png",
         "back_name": "伊芙利特",
-        "back_subname": "前莱茵生命医疗对象"
+        "back_subname": "前莱茵生命医疗对象",
+        "back_flavor": "伊芙利特，前莱茵生命医疗对象，重度感染者。拥有极高的源石适应性，伴随有多发性点火现象。进入莱茵生命前的履历缺失。现于罗德岛接受治疗，由医疗干员赫默担任监护与担保人。\n“每个孩子都曾偷偷描画过自己未来想成为的模样，而伊芙利特早已遇到那样一个人，对方是孩子的英雄，是安全感的象征，是她努力想要成为，甚至超越的人。而现在，她还在窃喜于能与其并肩作战，期许自己能够成为那个人最好的后盾。”"
       },
       {
         "code": "5CE083C3",
