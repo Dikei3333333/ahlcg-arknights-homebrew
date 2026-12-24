@@ -1,0 +1,46 @@
+{
+  "rheinmag_choice5": {
+    "zh": "对附属地点的一名敌人造成 1 点伤害",
+    "en": "Deal 1 damage at this location"
+  },
+  "rheinmag_choice6": {
+    "zh": "在附属地点发现 1 个线索",
+    "en": "Discover 1 clue here"
+  },
+  "rheinmag_choice7": {
+    "zh": "对附属地点的一名敌人造成 X 点伤害",
+    "en": "Deal X damage at this location"
+  },
+  "rheinmag_choice8": {
+    "zh": "在附属地点发现 X 个线索",
+    "en": "Discover X clues here"
+  },
+  "rheinmag_flipFace1": {
+    "zh": "将探险套组翻至B面",
+    "en": "Swap to the other face"
+  },
+  "rheinmag_flipFace2": {
+    "zh": "将探险套组翻至A面",
+    "en": "Swap to the other face"
+  },
+  "rheinsar_boostExhaust": {
+    "zh": "横置盾牌，伤害+1",
+    "en": "Exhaust Shield for +1 damage"
+  },
+  "rheinsar_boostCharge": {
+    "zh": "花费1充能，伤害+1",
+    "en": "Spend 1 charge for +1 damage"
+  },
+  "rheinsar_decline": {
+    "zh": "不追加伤害",
+    "en": "Skip"
+  },
+  "rheinsil_choice0": {
+    "zh": "治疗 1 点伤害",
+    "en": "Heal 1 damage"
+  },
+  "rheinsil_choice1": {
+    "zh": "治疗 1 点恐惧",
+    "en": "Heal 1 horror"
+  }
+}

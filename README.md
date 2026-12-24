@@ -1,45 +1,22 @@
-# 明日方舟 x 诡镇奇谈：莱茵生命调查员扩展包 (Arknights x AHLCG: Rhine Lab Investigator Expansion)
+# 莱茵生命调查员合集 · 0.5.23
 
-这是一个基于《明日方舟》莱茵生命阵营制作的《诡镇奇谈：卡牌版》（Arkham Horror LCG）同人自定义扩展包。
-本项目旨在将莱茵生命的干员们带入阿卡姆的疯狂世界（希望别疯狂），包含全新的调查员、专属和弱点。
-!!!!!Haskell这个语言完全不会（只会c，c++和python）所以大部分代码都是让大肥鱼帮忙写的!!!!!
+塞雷娅、赫默、麦哲伦、缪尔赛思、伊芙利特。详见[调查员介绍](src/rhine/莱茵生命调查员合集介绍.md)。
 
-本扩展包适用于 **arkham.build** 网页组卡器以及相关的网页版模拟器。推荐将模拟器本地部署来游玩，因为会更改后端文件。
+## Arkham Build 组牌
 
-## 📦 当前进度 (Current Progress)
+在 [Arkham Build](https://arkham.build/) 的自制内容中导入 [build.json](https://raw.githubusercontent.com/Dikei3333333/ahlcg-arknights-homebrew/main/json/build.json)。一个文件包含五名调查员及其专属牌和弱点。与旧版单人包共用部分卡号，请避免同时启用。麦哲伦套组的 B 面随 A 面翻转，钙质化绑定于盾牌，均无需单独加入牌库。
 
-目前计划推出莱茵生命的“五色”调查员，以及后续的中立扩。
+图片链接指向本仓库 main 分支的 [assets/rhine](assets/rhine)。将三个目录放在仓库根目录，换仓库或分支时同步替换 JSON 中的图片地址。伊芙利特的额外选牌范围通过中英文卡文匹配，翻译差异和定制卡可能影响筛选，请以卡背为准。
 
-### ✅ 已完成 (Completed)
-| 调查员 | 职业 | 代号/定位 | 专属卡牌 | 状态 |
-| :--- | :--- | :--- | :--- | :--- |
-| **赫默 (Silence)** | 探求者 (黄) | 莱茵生命研究员 | 医疗探机、无处安放的守护 | ✅ 已完成 (JSON/代码/卡图) |
-| **塞雷娅 (Saria)** | 守卫者 (蓝) | 前防莱茵生命卫科主任 | 盾牌、钙质化、家庭关系 | ✅ 已完成 (JSON/代码/卡图) |
+## ArkhamUI 实现
 
-### 🚧 施工中 随时可能发生变更(Work in Progress)
-*   [ ] **伊芙利特** - 求生者 (红)
-*   [✅] **麦哲伦** - 流浪者 (绿)，施工完成，已改用游戏内编辑器
-*   [ ] **缪尔赛思** - 潜修者 (紫)
+[src/rhine](src/rhine) 包含完整的卡牌规则 manifest.json、文本资源和打包脚本。使用 Python 3 在仓库根目录执行以下命令，输出文件需使用新路径。
 
-### 🔮 未来计划 也是随时可能发生变更并新开仓库(Roadmap)
-*   [ ] **博士** - 中立/白家 (包含大量专属盟友卡牌，敬请期待这场“抽卡”盛宴！)
+```sh
+python src/rhine/pack.py rhine-0.5.23.zip
+```
 
-## 🛠️ 安装与使用说明 (Installation & Usage)
-
-###  在 arkham.build / 网页模拟器 中使用
-*   下载 `json` 文件夹中的对应文件。
-*   在 `arkham.build` 的设置中导入 Fan-made Content。
-*   然后创建卡组，并导入模拟器中开始游玩。
-*   （如果你想要再网页版里有实际效果的游玩，请下载.hs的源码并重新编译后端，或者到已经部署好的网页端游玩）
-*   英文原仓库https://github.com/halogenandtoast/ArkhamHorror
-*   国内汉化作者仓库https://github.com/Victorzhou1996/Arkham-Horror-Local-CN
-*   给他们也star吧
-###  在 TTS 中使用
-*   如果要的人多我再去打包传一份创意工坊（目前还没传）
-
-## 🎨 设计理念 (Design Philosophy)
-*   **赫默**：依靠数据与医疗支援，体现学者的冷静与母亲的焦虑。
-*   **塞雷娅**：极致的防线，牺牲自己的状态来保护队友，但被“家庭关系”束缚。
+脚本将卡图映射到包内 art 目录。构筑文件供组牌网站使用，不随游戏包安装。
 
 ## 🙏 致谢 (Credits)
 *   **游戏机制与框架**：Fantasy Flight Games (FFG) - 《诡镇奇谈：卡牌版》
